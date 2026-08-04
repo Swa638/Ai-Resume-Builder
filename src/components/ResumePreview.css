@@ -1,0 +1,43 @@
+.resume-preview{
+    width:800px;
+    min-height:1100px;
+    padding:40px;
+    background:white;
+    color:#222;
+    font-family:Arial, sans-serif;
+}
+
+
+.resume-header{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    border-bottom:2px solid #ddd;
+    padding-bottom:20px;
+}
+
+
+.resume-photo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+
+.resume-header h1{
+    margin:0;
+    font-size:32px;
+}
+
+
+section{
+    margin-top:25px;
+}
+
+
+section h2{
+    font-size:20px;
+    border-bottom:1px solid #ddd;
+    padding-bottom:5px;
+}
